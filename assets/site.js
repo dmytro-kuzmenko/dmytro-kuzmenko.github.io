@@ -2,46 +2,41 @@
 
 /* Theme toggle: light <-> dark.
    No stored preference means "follow the OS", which the CSS handles on its own;
-   the first click resolves that into an explicit choice. */
+   the first click resolves that into an explicit choice. Icons swap in CSS. */
 (function() {
   const media = window.matchMedia('(prefers-color-scheme: dark)');
 
   function stored() {
-    const t = localStorage.getItem('theme');
-    return (t === 'light' || t === 'dark') ? t : null;
+    try {
+      const t = localStorage.getItem('theme');
+      return (t === 'light' || t === 'dark') ? t : null;
+    } catch (e) { return null; }
   }
 
   function effective() {
-    return stored() || (media.matches ? 'dark' : 'light');
+    return document.documentElement.getAttribute('data-theme') || stored() || (media.matches ? 'dark' : 'light');
   }
 
   function paintButton() {
     const btn = document.getElementById('theme-toggle');
     if (!btn) return;
-    const theme = effective();
-    const next = theme === 'dark' ? 'light' : 'dark';
-    btn.querySelector('i').className = 'fa-solid ' + (theme === 'dark' ? 'fa-moon' : 'fa-sun');
+    const next = effective() === 'dark' ? 'light' : 'dark';
     btn.title = 'Switch to ' + next + ' theme';
     btn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
   }
 
   document.addEventListener('DOMContentLoaded', function() {
     paintButton();
-
     const btn = document.getElementById('theme-toggle');
     if (btn) {
       btn.addEventListener('click', function() {
         const next = effective() === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', next);
-        localStorage.setItem('theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
         paintButton();
       });
     }
-
-    // While the visitor has made no explicit choice, follow the OS live.
-    media.addEventListener('change', function() {
-      if (!stored()) paintButton();
-    });
+    media.addEventListener('change', function() { if (!stored()) paintButton(); });
   });
 })();
 
@@ -101,41 +96,82 @@ document.addEventListener('DOMContentLoaded', function() {
   update();
 });
 
-/* BibTeX toggles — one open at a time */
+/* BibTeX toggles (one open at a time) and copy buttons */
 document.addEventListener('click', function(e) {
   const btn = e.target.closest('.bib-toggle');
   if (!btn) return;
-
   const box = document.getElementById(btn.dataset.bibId);
   if (!box) return;
-
   const willOpen = !box.classList.contains('open');
-
   document.querySelectorAll('.bib-box.open').forEach(function(b) { b.classList.remove('open'); });
   document.querySelectorAll('.bib-toggle').forEach(function(b) { b.setAttribute('aria-expanded', 'false'); });
-
   if (willOpen) {
     box.classList.add('open');
     btn.setAttribute('aria-expanded', 'true');
   }
 });
 
-/* Email reveal */
-document.addEventListener('DOMContentLoaded', function() {
-  const toggle = document.querySelector('.email-toggle');
-  const reveal = document.getElementById('email-reveal');
-  if (!toggle || !reveal) return;
+function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text).catch(function() { return legacyCopy(text); });
+  }
+  return legacyCopy(text);
+}
+function legacyCopy(text) {
+  return new Promise(function(resolve, reject) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    ok ? resolve() : reject(new Error('copy failed'));
+  });
+}
 
-  toggle.addEventListener('click', function() {
-    if (reveal.hasAttribute('hidden')) {
-      const user = toggle.dataset.user || '';
-      const domain = toggle.dataset.domain || '';
-      reveal.textContent = user + ' at ' + domain;
-      reveal.removeAttribute('hidden');
-      toggle.setAttribute('aria-expanded', 'true');
-    } else {
-      reveal.setAttribute('hidden', '');
-      toggle.setAttribute('aria-expanded', 'false');
-    }
+document.addEventListener('click', function(e) {
+  const btn = e.target.closest('.copy-btn');
+  if (!btn) return;
+  const code = btn.parentElement.querySelector('pre');
+  if (!code) return;
+  const label = btn.querySelector('span');
+  copyText(code.textContent).then(function() {
+    btn.classList.add('copied');
+    if (label) label.textContent = 'Copied';
+    btn.querySelector('use').setAttribute('href', '#i-check');
+    setTimeout(function() {
+      btn.classList.remove('copied');
+      if (label) label.textContent = 'Copy';
+      btn.querySelector('use').setAttribute('href', '#i-copy');
+    }, 1600);
+  }).catch(function() {
+    const range = document.createRange();
+    range.selectNodeContents(code);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    if (label) label.textContent = 'Press Ctrl+C';
+    setTimeout(function() { if (label) label.textContent = 'Copy'; }, 2400);
+  });
+});
+
+/* Email reveal (hero and footer) */
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.email-toggle').forEach(function(toggle) {
+    const reveal = document.getElementById(toggle.getAttribute('aria-controls'));
+    if (!reveal) return;
+    toggle.addEventListener('click', function() {
+      if (reveal.hasAttribute('hidden')) {
+        reveal.textContent = (toggle.dataset.user || '') + ' at ' + (toggle.dataset.domain || '');
+        reveal.removeAttribute('hidden');
+        toggle.setAttribute('aria-expanded', 'true');
+      } else {
+        reveal.setAttribute('hidden', '');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
   });
 });

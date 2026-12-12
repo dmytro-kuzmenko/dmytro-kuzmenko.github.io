@@ -4,45 +4,53 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FAF6F0" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#15110F" media="(prefers-color-scheme: dark)" />
   <title>Publications — Dmytro Kuzmenko</title>
-  <meta name="description" content="Full publication list for Dmytro Kuzmenko — robotics, machine learning, and human-robot interaction research." />
+  <meta name="description" content="Full publication list for Dmytro Kuzmenko: robotics, machine learning, and human-robot interaction research." />
   <link rel="canonical" href="https://dmytro-kuzmenko.github.io/publications.html" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://dmytro-kuzmenko.github.io/publications.html" />
+  <meta property="og:site_name" content="Dmytro Kuzmenko" />
   <meta property="og:title" content="Publications — Dmytro Kuzmenko" />
-  <meta property="og:description" content="Full publication list — robotics, machine learning, and human-robot interaction research." />
-  <meta property="og:image" content="https://dmytro-kuzmenko.github.io/files/pfp.jpg" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:description" content="Full publication list: robotics, machine learning, and human-robot interaction research." />
+  <meta property="og:image" content="https://dmytro-kuzmenko.github.io/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Dmytro Kuzmenko, machine learning researcher" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kuzmenko_dmytro" />
   <meta name="twitter:title" content="Publications — Dmytro Kuzmenko" />
-  <meta name="twitter:image" content="https://dmytro-kuzmenko.github.io/files/pfp.jpg" />
+  <meta name="twitter:description" content="Full publication list: robotics, machine learning, and human-robot interaction research." />
+  <meta name="twitter:image" content="https://dmytro-kuzmenko.github.io/og-card.png" />
+
+  <!-- Apply saved theme before first paint to avoid a flash of the wrong theme -->
+  <script>
+  (function() {
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
 
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="assets/style.css" />
-
-  <script>
-  (function() {
-    var t = localStorage.getItem('theme');
-    if (t === 'light' || t === 'dark') {
-      document.documentElement.setAttribute('data-theme', t);
-    }
-  })();
-  </script>
 </head>
-
 <body>
+
+  <svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></symbol><symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5M9 13h6M9 17h6M9 9h1.5"/></symbol><symbol id="i-scholar" viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol><symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path transform="scale(1.5)" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19"/></symbol><symbol id="i-braces" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.5H7a2 2 0 0 0-2 2v4a2.5 2.5 0 0 1-2 2.5 2.5 2.5 0 0 1 2 2.5v4a2 2 0 0 0 2 2h1M16 3.5h1a2 2 0 0 1 2 2v4a2.5 2.5 0 0 0 2 2.5 2.5 2.5 0 0 0-2 2.5v4a2 2 0 0 1-2 2h-1"/></symbol><symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7 10l5 5 5-5M4 20.5h16"/></symbol><symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol></svg>
 
   <a href="#main" class="skip-link">Skip to content</a>
 
-  <!-- NAV -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Main">
     <div class="navbar-inner">
       <div class="nav-left">
         <a href="index.html">Dmytro Kuzmenko</a>
@@ -51,15 +59,15 @@
         <div class="nav-right" id="nav-links">
           <a href="index.html#about">About</a>
           <a href="index.html#news">News</a>
-          <a href="publications.html" class="active">Publications</a>
-          <a href="index.html#service">Service</a>
+          <a href="publications.html" class="active" aria-current="page">Publications</a>
           <a href="index.html#teaching">Teaching</a>
+          <a href="index.html#service">Service</a>
         </div>
-        <button id="theme-toggle" class="theme-btn" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">
-          <i class="fa-solid fa-sun"></i>
+        <button id="theme-toggle" class="theme-btn" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">
+          <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
         </button>
-        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
-          <i class="fa-solid fa-bars"></i>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
         </button>
       </div>
     </div>
@@ -69,150 +77,114 @@
 
     <section class="section">
       <div class="section-head">
-        <h1 class="page-title">All Publications</h1>
-        <a class="view-all" href="index.html#about"><i class="fa-solid fa-arrow-left"></i> Back to home</a>
+        <h1 class="page-title">Publications</h1>
+        <div class="head-links">
+          <a class="view-all" href="publications.bib" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> publications.bib</a>
+          <a class="view-all" href="index.html#about"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg> Back to home</a>
+        </div>
       </div>
+
+      <h2 class="group-title">Journal Articles</h2>
       <div class="pubs">
+<article class="pub">
+  <div class="pub-thumb"><img src="files/moira.webp" alt="MoIRA architecture thumbnail" width="640" height="382" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">MoIRA: Modular Instruction Routing Architecture for Multi-Task Robotics</h3>
+    <div class="pub-authors"><b>D. Kuzmenko</b>, N. Shvai</div>
+    <div class="pub-venue">Neurocomputing, 2026</div>
+    <div class="linkbar">
+      <a class="pill" href="https://doi.org/10.1016/j.neucom.2026.132962" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg> Full paper</a>
+      <a class="pill" href="https://arxiv.org/abs/2507.01843" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <a class="pill" href="https://github.com/dmytro-kuzmenko/moira" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Code</a>
+      <a class="pill" href="https://dmytro-kuzmenko.github.io/moira/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Website</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-moira" aria-expanded="false" aria-controls="bib-moira"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-moira" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@article{KUZMENKO2026132962,
+  title = {MoIRA: Modular instruction routing architecture for multi-task robotics},
+  journal = {Neurocomputing},
+  volume = {674},
+  pages = {132962},
+  year = {2026},
+  issn = {0925-2312},
+  doi = {https://doi.org/10.1016/j.neucom.2026.132962},
+  url = {https://www.sciencedirect.com/science/article/pii/S0925231226003590},
+  author = {Dmytro Kuzmenko and Nadiya Shvai},
+}</code></pre>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-thumb"><img src="files/agenticrl.webp" alt="Energy conservation thumbnail" width="510" height="272" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">Energy Conservation for Autonomous Agents Using Reinforcement Learning</h3>
+    <div class="pub-authors">V. Beimuk, <b>D. Kuzmenko</b></div>
+    <div class="pub-venue">NaUKMA Research Papers: Computer Science, 2025</div>
+    <div class="linkbar">
+      <a class="pill" href="https://doi.org/10.18523/2617-3808.2025.8.68-75" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg> Full paper</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-energy" aria-expanded="false" aria-controls="bib-energy"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-energy" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@article{beimuk2025energy,
+  title={Energy conservation for autonomous agents using reinforcement learning},
+  author={Beimuk, V. and Kuzmenko, D.},
+  journal={NaUKMA Research Papers. Computer Science},
+  volume={8},
+  pages={68--75},
+  year={2025},
+  doi={10.18523/2617-3808.2025.8.68-75}
+}</code></pre>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-thumb"><img src="files/poster.webp" alt="StairNet thumbnail" width="640" height="413" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">StairNet: Visual Recognition of Stairs for Human-Robot Locomotion</h3>
+    <div class="pub-authors">A. G. Kurbis, <b>D. Kuzmenko</b>, B. Ivanyuk-Skulskiy, A. Mihailidis, B. Laschowski</div>
+    <div class="pub-venue">BioMedical Engineering OnLine, 2024</div>
+    <div class="linkbar">
+      <a class="pill" href="https://doi.org/10.1186/s12938-024-01216-0" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg> Full paper</a>
+      <a class="pill" href="https://arxiv.org/abs/2310.20666" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-stairnet" aria-expanded="false" aria-controls="bib-stairnet"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-stairnet" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@article{Kurbis2024StairNet,
+  title   = {StairNet: Visual Recognition of Stairs for Human-Robot Locomotion},
+  author  = {Kurbis, Andrew Garrett and Kuzmenko, Dmytro and Ivanyuk-Skulskiy, Bogdan and Mihailidis, Alex and Laschowski, Brokoslaw},
+  journal = {BioMedical Engineering OnLine},
+  volume  = {23},
+  number  = {20},
+  year    = {2024},
+  doi     = {10.1186/s12938-024-01216-0},
+  url     = {https://doi.org/10.1186/s12938-024-01216-0}
+}</code></pre>
+    </div>
+  </div>
+</article>
+      </div>
 
-        <!-- EMR 2026 @ ECCV -->
-        <div class="pub">
-            <img src="files/proxemics.webp" alt="Proxemic risk assessment results thumbnail" width="640" height="383" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                Can Vision-Language Models Assess Proxemic Risk from Egocentric Robot Images?
-            </div>
-            <div class="pub-authors">
-                V. Rudas<sup>†</sup>, <b>D. Kuzmenko</b>
-            </div>
-            <div class="pub-venue">
-                EMR Workshop at the European Conference on Computer Vision (ECCV), 2026 (non-archival)
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://arxiv.org/abs/2608.12515" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> arXiv</a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-proxemic" aria-expanded="false" aria-controls="bib-proxemic">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-proxemic" class="bib-box">
-                <pre>@misc{rudas2026proxemic,
-                      title={Can Vision-Language Models Assess Proxemic Risk from Egocentric Robot Images?},
-                      author={Vladyslava Rudas and Dmytro Kuzmenko},
-                      year={2026},
-                      eprint={2608.12515},
-                      archivePrefix={arXiv},
-                      primaryClass={cs.CV},
-                      note={Accepted at the EMR 2026 workshop at ECCV 2026 (non-archival)},
-                      url={https://arxiv.org/abs/2608.12515},
-                }</pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- CDEL 2026 @ ECCV -->
-        <div class="pub">
-            <img src="files/dt_calib.webp" alt="Digital twin calibration pipeline thumbnail" width="640" height="220" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                Trajectory Design and Budgeted Querying for Digital Twin Calibration
-            </div>
-            <div class="pub-authors">
-                V. Spitkovska<sup>†</sup>, <b>D. Kuzmenko</b>
-            </div>
-            <div class="pub-venue">
-                CDEL Workshop at the European Conference on Computer Vision (ECCV), 2026 (non-archival)
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://arxiv.org/abs/2608.08631" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> arXiv</a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-dtcalib" aria-expanded="false" aria-controls="bib-dtcalib">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-dtcalib" class="bib-box">
-                <pre>@misc{spitkovska2026trajectory,
-                      title={Trajectory Design and Budgeted Querying for Digital Twin Calibration},
-                      author={Vladyslava Spitkovska and Dmytro Kuzmenko},
-                      year={2026},
-                      eprint={2608.08631},
-                      archivePrefix={arXiv},
-                      primaryClass={cs.LG},
-                      note={Accepted at the CDEL 2026 workshop at ECCV 2026 (non-archival)},
-                      url={https://arxiv.org/abs/2608.08631},
-                }</pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- MoIRA -->
-        <div class="pub">
-            <img src="files/moira.webp" alt="MoIRA preprint thumbnail" width="640" height="382" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                MoIRA: Modular Instruction Routing Architecture for Multi-Task Robotics
-            </div>
-            <div class="pub-authors">
-                <b>D. Kuzmenko</b>, N. Shvai
-            </div>
-            <div class="pub-venue">
-                Neurocomputing, 2026
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://authors.elsevier.com/a/1marD3INukZw26" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> Full paper</a>
-                <a class="pill" href="https://arxiv.org/abs/2507.01843" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> arXiv</a>
-                <a class="pill" href="https://github.com/dmytro-kuzmenko/moira" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github"></i> Code
-                </a>
-                <a class="pill" href="https://dmytro-kuzmenko.github.io/moira/" target="_blank" rel="noopener">
-                  <i class="fa-solid fa-globe"></i> Website
-                </a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-moira" aria-expanded="false" aria-controls="bib-moira">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-moira" class="bib-box">
-                <pre>@article{KUZMENKO2026132962,
-title = {MoIRA: Modular instruction routing architecture for multi-task robotics},
-journal = {Neurocomputing},
-volume = {674},
-pages = {132962},
-year = {2026},
-issn = {0925-2312},
-doi = {https://doi.org/10.1016/j.neucom.2026.132962},
-url = {https://www.sciencedirect.com/science/article/pii/S0925231226003590},
-author = {Dmytro Kuzmenko and Nadiya Shvai},
-}</pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- EED Gym (HRI 2026) -->
-        <div class="pub">
-          <img src="files/eed_gym.webp" alt="EED Gym thumbnail" width="640" height="333" loading="lazy" />
-          <div>
-            <div class="pub-title">
-              When Robots Say No: The Empathic Ethical Disobedience Benchmark
-            </div>
-            <div class="pub-authors">
-              <b>D. Kuzmenko</b>, N. Shvai
-            </div>
-            <div class="pub-venue">
-              ACM/IEEE International Conference on Human-Robot Interaction (HRI), 2026
-            </div>
-            <div class="linkbar">
-              <a class="pill" href="https://doi.org/10.1145/3757279.3785547" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> Full paper</a>
-              <a class="pill" href="https://arxiv.org/abs/2512.18474" target="_blank" rel="noopener">
-                <i class="fa-regular fa-file-lines"></i> arXiv
-              </a>
-              <a class="pill" href="https://github.com/dmytro-kuzmenko/eed_gym" target="_blank" rel="noopener">
-                <i class="fa-brands fa-github"></i> Code
-              </a>
-              <a class="pill" href="https://dmytro-kuzmenko.github.io/eed-gym/" target="_blank" rel="noopener">
-                <i class="fa-solid fa-globe"></i> Website
-              </a>
-              <button type="button" class="pill bib-toggle" data-bib-id="bib-eedgym" aria-expanded="false" aria-controls="bib-eedgym">
-                <i class="fa-solid fa-quote-right"></i> Bib
-              </button>
-              <div id="bib-eedgym" class="bib-box">
-        <pre>@inproceedings{kuzmenko2026eedgym,
+      <h2 class="group-title">Conference Papers</h2>
+      <div class="pubs">
+<article class="pub">
+  <div class="pub-thumb"><img src="files/eed_gym.webp" alt="EED Gym thumbnail" width="640" height="333" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">When Robots Say No: The Empathic Ethical Disobedience Benchmark</h3>
+    <div class="pub-authors"><b>D. Kuzmenko</b>, N. Shvai</div>
+    <div class="pub-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI), 2026</div>
+    <div class="linkbar">
+      <a class="pill" href="https://doi.org/10.1145/3757279.3785547" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg> Full paper</a>
+      <a class="pill" href="https://arxiv.org/abs/2512.18474" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <a class="pill" href="https://github.com/dmytro-kuzmenko/eed_gym" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Code</a>
+      <a class="pill" href="https://dmytro-kuzmenko.github.io/eed-gym/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Website</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-eedgym" aria-expanded="false" aria-controls="bib-eedgym"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-eedgym" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@inproceedings{kuzmenko2026eedgym,
   title     = {When Robots Say No: The Empathic Ethical Disobedience Benchmark},
   author    = {Kuzmenko, Dmytro and Shvai, Nadiya},
   booktitle = {Proceedings of the ACM/IEEE International Conference on Human-Robot Interaction (HRI)},
@@ -220,234 +192,190 @@ author = {Dmytro Kuzmenko and Nadiya Shvai},
   year      = {2026},
   publisher = {ACM},
   doi       = {10.1145/3757279.3785547},
-}</pre>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Energy Conservation (Journal, 2025) -->
-        <div class="pub">
-            <img src="files/agenticrl.webp" alt="Energy conservation thumbnail" width="510" height="272" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                Energy Conservation for Autonomous Agents Using Reinforcement Learning
-            </div>
-            <div class="pub-authors">
-                V. Beimuk, <b>D. Kuzmenko</b>
-            </div>
-            <div class="pub-venue">
-                NaUKMA Research Papers: Computer Science, 2025
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://doi.org/10.18523/2617-3808.2025.8.68-75" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> Full paper</a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-energy" aria-expanded="false" aria-controls="bib-energy">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-energy" class="bib-box">
-                <pre>@article{beimuk2025energy,
-                  title={Energy conservation for autonomous agents using reinforcement learning},
-                  author={Beimuk, V. and Kuzmenko, D.},
-                  journal={NaUKMA Research Papers. Computer Science},
-                  volume={8},
-                  pages={68--75},
-                  year={2025},
-                  doi={10.18523/2617-3808.2025.8.68-75}
-                }</pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- Preprint: TD-MPC-Opt -->
-        <div class="pub">
-            <img src="files/tdmpcopt.webp" alt="TD-MPC-Opt preprint thumbnail" width="586" height="330" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                TD-MPC-Opt: Distilling Model-Based Multi-Task Reinforcement Learning Agents
-            </div>
-            <div class="pub-authors">
-                <b>D. Kuzmenko</b>, N. Shvai
-            </div>
-            <div class="pub-venue">
-                Preprint (under review), 2025
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://arxiv.org/abs/2507.01823" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> arXiv</a>
-                <a class="pill" href="https://github.com/dmytro-kuzmenko/td-mpc-opt" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github"></i> Code
-                </a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-tdmpc" aria-expanded="false" aria-controls="bib-tdmpc">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-tdmpc" class="bib-box">
-                <pre>@misc{kuzmenko2025tdmpcoptdistillingmodelbasedmultitask,
-                      title={TD-MPC-Opt: Distilling Model-Based Multi-Task Reinforcement Learning Agents},
-                      author={Dmytro Kuzmenko and Nadiya Shvai},
-                      year={2025},
-                      eprint={2507.01823},
-                      archivePrefix={arXiv},
-                      primaryClass={cs.LG},
-                      url={https://arxiv.org/abs/2507.01823},
-                }</pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- AAMAS 2025 -->
-        <div class="pub">
-            <img src="files/aamas.webp" alt="AAMAS 2025 thumbnail" width="611" height="376" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                Knowledge Transfer in Model-Based Reinforcement Learning Agents for Efficient Multi-Task Learning
-            </div>
-            <div class="pub-authors">
-                <b>D. Kuzmenko</b>, N. Shvai
-            </div>
-            <div class="pub-venue">
-                International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2025
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://dl.acm.org/doi/10.5555/3709347.3743949" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> Full paper</a>
-                <a class="pill" href="https://arxiv.org/abs/2501.05329" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> arXiv</a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-aamas" aria-expanded="false" aria-controls="bib-aamas">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-aamas" class="bib-box">
-                <pre>@inproceedings{10.5555/3709347.3743949,
-                  author = {Kuzmenko, Dmytro and Shvai, Nadiya},
-                  title = {Knowledge Transfer in Model-Based Reinforcement Learning Agents for Efficient Multi-Task Learning},
-                  year = {2025},
-                  isbn = {9798400714269},
-                  publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
-                  address = {Richland, SC},
-                  booktitle = {Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems},
-                  pages = {2597-2599},
-                  numpages = {3},
-                  keywords = {efficient rl agents, knowledge distillation, model compression, model-based reinforcement learning, multi-task learning},
-                  location = {Detroit, MI, USA},
-                  series = {AAMAS '25}
-                }</pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- ICTERI 2024 (published 2025 volume, conference 2024) -->
-        <div class="pub">
-            <img src="files/icteri_preprint.webp" alt="ICTERI 2024 thumbnail" width="640" height="335" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                Balancing Performance and Efficiency in Zero-Shot Robotic Navigation
-            </div>
-            <div class="pub-authors">
-                <b>D. Kuzmenko</b>, N. Shvai
-            </div>
-            <div class="pub-venue">
-                ICTERI 2024, Communications in Computer and Information Science (Springer), 2025
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://doi.org/10.1007/978-3-031-81372-6_28" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> Full paper</a>
-                <a class="pill" href="https://arxiv.org/abs/2406.03015" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> arXiv</a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-icteri" aria-expanded="false" aria-controls="bib-icteri">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-icteri" class="bib-box">
-                <pre>@incollection{KuzmenkoShvai2025ZeroShotNavigation,
-                title     = {Balancing Performance and Efficiency in Zero-Shot Robotic Navigation},
-                author    = {Kuzmenko, Dmytro and Shvai, Nadiya},
-                booktitle = {Information and Communication Technologies in Education, Research, and Industrial Applications},
-                series    = {Communications in Computer and Information Science},
-                volume    = {2359},
-                pages     = {370--381},
-                year      = {2025},
-                publisher = {Springer, Cham},
-                doi       = {10.1007/978-3-031-81372-6\_28},
-                url       = {https://doi.org/10.1007/978-3-031-81372-6_28}
-              }</pre>
-              </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- StairNet (Journal, 2024) -->
-        <div class="pub">
-            <img src="files/poster.webp" alt="StairNet thumbnail" width="640" height="413" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                StairNet: Visual Recognition of Stairs for Human-Robot Locomotion
-            </div>
-            <div class="pub-authors">
-                A. G. Kurbis, <b>D. Kuzmenko</b>, B. Ivanyuk-Skulskiy, A. Mihailidis, B. Laschowski
-            </div>
-            <div class="pub-venue">
-                BioMedical Engineering OnLine, 2024
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://doi.org/10.1186/s12938-024-01216-0" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> Full paper</a>
-                <a class="pill" href="https://arxiv.org/abs/2310.20666" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> arXiv</a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-stairnet" aria-expanded="false" aria-controls="bib-stairnet">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-stairnet" class="bib-box">
-                <pre>@article{Kurbis2024StairNet,
-                    title   = {StairNet: Visual Recognition of Stairs for Human-Robot Locomotion},
-                    author  = {Kurbis, Andrew Garrett and Kuzmenko, Dmytro and Ivanyuk-Skulskiy, Bogdan and Mihailidis, Alex and Laschowski, Brokoslaw},
-                    journal = {BioMedical Engineering OnLine},
-                    volume  = {23},
-                    number  = {20},
-                    year    = {2024},
-                    doi     = {10.1186/s12938-024-01216-0},
-                    url     = {https://doi.org/10.1186/s12938-024-01216-0}
-                  }</pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
-        <!-- IROS 2023 -->
-        <div class="pub">
-            <img src="files/iros.webp" alt="IROS 2023 thumbnail" width="640" height="348" loading="lazy" />
-            <div>
-            <div class="pub-title">
-                Efficient Visual Perception of Human-Robot Walking Environments Using Semi-Supervised Learning
-            </div>
-            <div class="pub-authors">
-                <b>D. Kuzmenko</b>, O. Tsepa, A. G. Kurbis, A. Mihailidis, B. Laschowski
-            </div>
-            <div class="pub-venue">
-                IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023
-            </div>
-            <div class="linkbar">
-                <a class="pill" href="https://doi.org/10.1109/IROS55552.2023.10341654" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> Full paper</a>
-                <a class="pill" href="https://www.biorxiv.org/content/10.1101/2023.06.28.546903v1" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> bioRxiv</a>
-                <button type="button" class="pill bib-toggle" data-bib-id="bib-exonetssl" aria-expanded="false" aria-controls="bib-exonetssl">
-                  <i class="fa-solid fa-quote-right"></i> Bib
-                </button>
-                <div id="bib-exonetssl" class="bib-box">
-                <pre>@INPROCEEDINGS{10341654,
-                  author={Kuzmenko, Dmytro and Tsepa, Oleksii and Kurbis, Andrew Garrett and Mihailidis, Alex and Laschowski, Brokoslaw},
-                  booktitle={2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-                  title={Efficient Visual Perception of Human-Robot Walking Environments Using Semi-Supervised Learning},
-                  year={2023},
-                  volume={},
-                  number={},
-                  pages={6544-6549},
-                  keywords={Legged locomotion;Training;Supervised learning;Semisupervised learning;Transformers;Real-time systems;Standards},
-                  doi={10.1109/IROS55552.2023.10341654}}
-                </pre>
-                </div>
-            </div>
-            </div>
-        </div>
-
+}</code></pre>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-thumb"><img src="files/aamas.webp" alt="AAMAS 2025 thumbnail" width="611" height="376" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">Knowledge Transfer in Model-Based Reinforcement Learning Agents for Efficient Multi-Task Learning</h3>
+    <div class="pub-authors"><b>D. Kuzmenko</b>, N. Shvai</div>
+    <div class="pub-venue">International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2025</div>
+    <div class="linkbar">
+      <a class="pill" href="https://dl.acm.org/doi/10.5555/3709347.3743949" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg> Full paper</a>
+      <a class="pill" href="https://arxiv.org/abs/2501.05329" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-aamas" aria-expanded="false" aria-controls="bib-aamas"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-aamas" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@inproceedings{10.5555/3709347.3743949,
+  author = {Kuzmenko, Dmytro and Shvai, Nadiya},
+  title = {Knowledge Transfer in Model-Based Reinforcement Learning Agents for Efficient Multi-Task Learning},
+  year = {2025},
+  isbn = {9798400714269},
+  publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
+  address = {Richland, SC},
+  booktitle = {Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems},
+  pages = {2597-2599},
+  numpages = {3},
+  keywords = {efficient rl agents, knowledge distillation, model compression, model-based reinforcement learning, multi-task learning},
+  location = {Detroit, MI, USA},
+  series = {AAMAS '25}
+}</code></pre>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-thumb"><img src="files/icteri_preprint.webp" alt="ICTERI 2024 thumbnail" width="640" height="335" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">Balancing Performance and Efficiency in Zero-Shot Robotic Navigation</h3>
+    <div class="pub-authors"><b>D. Kuzmenko</b>, N. Shvai</div>
+    <div class="pub-venue">ICTERI 2024, Communications in Computer and Information Science (Springer), 2025</div>
+    <div class="linkbar">
+      <a class="pill" href="https://doi.org/10.1007/978-3-031-81372-6_28" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg> Full paper</a>
+      <a class="pill" href="https://arxiv.org/abs/2406.03015" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-icteri" aria-expanded="false" aria-controls="bib-icteri"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-icteri" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@incollection{KuzmenkoShvai2025ZeroShotNavigation,
+  title     = {Balancing Performance and Efficiency in Zero-Shot Robotic Navigation},
+  author    = {Kuzmenko, Dmytro and Shvai, Nadiya},
+  booktitle = {Information and Communication Technologies in Education, Research, and Industrial Applications},
+  series    = {Communications in Computer and Information Science},
+  volume    = {2359},
+  pages     = {370--381},
+  year      = {2025},
+  publisher = {Springer, Cham},
+  doi       = {10.1007/978-3-031-81372-6\_28},
+  url       = {https://doi.org/10.1007/978-3-031-81372-6_28}
+}</code></pre>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-thumb"><img src="files/iros.webp" alt="IROS 2023 thumbnail" width="640" height="348" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">Efficient Visual Perception of Human-Robot Walking Environments Using Semi-Supervised Learning</h3>
+    <div class="pub-authors"><b>D. Kuzmenko</b>, O. Tsepa, A. G. Kurbis, A. Mihailidis, B. Laschowski</div>
+    <div class="pub-venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023</div>
+    <div class="linkbar">
+      <a class="pill" href="https://doi.org/10.1109/IROS55552.2023.10341654" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg> Full paper</a>
+      <a class="pill" href="https://www.biorxiv.org/content/10.1101/2023.06.28.546903v1" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> bioRxiv</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-exonetssl" aria-expanded="false" aria-controls="bib-exonetssl"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-exonetssl" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@INPROCEEDINGS{10341654,
+  author={Kuzmenko, Dmytro and Tsepa, Oleksii and Kurbis, Andrew Garrett and Mihailidis, Alex and Laschowski, Brokoslaw},
+  booktitle={2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  title={Efficient Visual Perception of Human-Robot Walking Environments Using Semi-Supervised Learning},
+  year={2023},
+  volume={},
+  number={},
+  pages={6544-6549},
+  keywords={Legged locomotion;Training;Supervised learning;Semisupervised learning;Transformers;Real-time systems;Standards},
+  doi={10.1109/IROS55552.2023.10341654}}</code></pre>
+    </div>
+  </div>
+</article>
       </div>
+
+      <h2 class="group-title">Workshop Papers</h2>
+      <div class="pubs">
+<article class="pub">
+  <div class="pub-thumb"><img src="files/proxemics.webp" alt="Proxemic risk assessment results thumbnail" width="640" height="383" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">Can Vision-Language Models Assess Proxemic Risk from Egocentric Robot Images?</h3>
+    <div class="pub-authors">V. Rudas<sup>†</sup>, <b>D. Kuzmenko</b></div>
+    <div class="pub-venue">EMR Workshop at the European Conference on Computer Vision (ECCV), 2026 (non-archival)</div>
+    <div class="linkbar">
+      <a class="pill" href="https://arxiv.org/abs/2608.12515" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-proxemic" aria-expanded="false" aria-controls="bib-proxemic"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-proxemic" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@misc{rudas2026proxemic,
+  title={Can Vision-Language Models Assess Proxemic Risk from Egocentric Robot Images?},
+  author={Vladyslava Rudas and Dmytro Kuzmenko},
+  year={2026},
+  eprint={2608.12515},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  note={Accepted at the EMR 2026 workshop at ECCV 2026 (non-archival)},
+  url={https://arxiv.org/abs/2608.12515},
+}</code></pre>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-thumb"><img src="files/dt_calib.webp" alt="Digital twin calibration pipeline thumbnail" width="640" height="220" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">Trajectory Design and Budgeted Querying for Digital Twin Calibration</h3>
+    <div class="pub-authors">V. Spitkovska<sup>†</sup>, <b>D. Kuzmenko</b></div>
+    <div class="pub-venue">CDEL Workshop at the European Conference on Computer Vision (ECCV), 2026 (non-archival)</div>
+    <div class="linkbar">
+      <a class="pill" href="https://arxiv.org/abs/2608.08631" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-dtcalib" aria-expanded="false" aria-controls="bib-dtcalib"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-dtcalib" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@misc{spitkovska2026trajectory,
+  title={Trajectory Design and Budgeted Querying for Digital Twin Calibration},
+  author={Vladyslava Spitkovska and Dmytro Kuzmenko},
+  year={2026},
+  eprint={2608.08631},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  note={Accepted at the CDEL 2026 workshop at ECCV 2026 (non-archival)},
+  url={https://arxiv.org/abs/2608.08631},
+}</code></pre>
+    </div>
+  </div>
+</article>
+      </div>
+
+      <h2 class="group-title">Preprints</h2>
+      <div class="pubs">
+<article class="pub">
+  <div class="pub-thumb"><img src="files/tdmpcopt.webp" alt="TD-MPC-Opt preprint thumbnail" width="586" height="330" loading="lazy" decoding="async" /></div>
+  <div class="pub-body">
+    <h3 class="pub-title">TD-MPC-Opt: Distilling Model-Based Multi-Task Reinforcement Learning Agents</h3>
+    <div class="pub-authors"><b>D. Kuzmenko</b>, N. Shvai</div>
+    <div class="pub-venue">Preprint (under review), 2025</div>
+    <div class="linkbar">
+      <a class="pill" href="https://arxiv.org/abs/2507.01823" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> arXiv</a>
+      <a class="pill" href="https://github.com/dmytro-kuzmenko/td-mpc-opt" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Code</a>
+      <button type="button" class="pill bib-toggle" data-bib-id="bib-tdmpc" aria-expanded="false" aria-controls="bib-tdmpc"><svg class="icon" aria-hidden="true"><use href="#i-braces"/></svg> BibTeX</button>
+    </div>
+    <div id="bib-tdmpc" class="bib-box">
+      <button type="button" class="copy-btn" aria-label="Copy BibTeX"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+      <pre><code>@misc{kuzmenko2025tdmpcoptdistillingmodelbasedmultitask,
+  title={TD-MPC-Opt: Distilling Model-Based Multi-Task Reinforcement Learning Agents},
+  author={Dmytro Kuzmenko and Nadiya Shvai},
+  year={2025},
+  eprint={2507.01823},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2507.01823},
+}</code></pre>
+    </div>
+  </div>
+</article>
+      </div>
+
       <p class="small pub-note"><sup>†</sup> Student I supervised</p>
     </section>
 
-    <footer>
-      <div>© Dmytro Kuzmenko 2026</div>
+    <footer class="site-footer">
+      <div class="footer-links">
+        <button class="link-btn email-toggle" type="button" aria-controls="email-reveal-footer" aria-expanded="false" data-user="dmytro.o.kuzmenko" data-domain="gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Email</button>
+        <a href="https://scholar.google.com/citations?user=8gFMCU0AAAAJ&hl=en" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> Scholar</a>
+        <a href="https://github.com/dmytro-kuzmenko" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+      </div>
+      <div id="email-reveal-footer" class="email-reveal" hidden></div>
+      <div class="colophon">© Dmytro Kuzmenko 2026</div>
     </footer>
 
   </main>
