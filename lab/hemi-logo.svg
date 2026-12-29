@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>HEMI Lab</title>
+  <style>
+    .frame { fill: #1E1815 }
+    .core { fill: #7A1C32 }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #F2EAE0 }
+      .core { fill: #D14D6A }
+    }
+  </style>
+  <path class="frame" d="M 10 10 H 20 V 19.561 A 22 22 0 0 1 44 19.561 V 10 H 54 V 54 H 44 V 38 A 12 12 0 0 0 20 38 V 54 H 10 Z"/>
+  <path class="core" d="M 24 54 A 8 8 0 0 1 40 54 Z"/>
+</svg>
