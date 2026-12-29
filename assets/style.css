@@ -368,7 +368,7 @@ html[data-theme="dark"] .pub-thumb img{ filter: brightness(.94); }
 .lab-pillars article, .lab-cohort{ background: var(--surface); }
 .lab-pillars h3, .lab-cohort h3{ font-size: 1.25rem; line-height: 1.25; text-wrap: balance; }
 .lab-pillars p, .lab-lead p, .lab-cohort p{ font-size: 15px; margin: 8px 0 0; }
-.lab-lead{ display: grid; grid-template-columns: 19% 1fr; gap: 24px; align-items: center; }
+.lab-lead{ display: grid; grid-template-columns: 120px 1fr; gap: 22px; align-items: center; }
 .lab-lead .pfp{ width: 100%; margin: 0; }
 .lab-lead h3{ font-size: 1.45rem; line-height: 1.3; margin-top: 4px; }
 .lab-cohort{
